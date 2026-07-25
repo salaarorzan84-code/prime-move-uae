@@ -1,11 +1,11 @@
-import aboutImage from "../assets/images/about.jpg";
+import truck from "../assets/images/truck.jpg";
 
 function About() {
   return (
     <section className="about" id="about">
 
       <div className="about-image">
-        <img src={aboutImage} alt="About Prime Move UAE" />
+        <img src={truck} alt="Prime Move UAE" />
       </div>
 
       <div className="about-content">

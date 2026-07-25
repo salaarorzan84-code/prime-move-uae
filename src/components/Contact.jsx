@@ -75,12 +75,13 @@ function Contact() {
 
             <div className="info-box">
               <h3>📞 Phone</h3>
-              <p>+971 50 123 4567</p>
+              <p>+971 055-897-2840</p>
             </div>
 
             <div className="info-box">
               <h3>📧 Email</h3>
-              <p>info@primemoveuae.com</p>
+              <p>d2dwasteremoval@gmail.com
+</p>
             </div>
 
             <div className="info-box">
