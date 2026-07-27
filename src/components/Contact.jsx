@@ -24,8 +24,8 @@ function Contact() {
 
     emailjs
       .send(
-        "service_oh2n8pl",
-        "template_c4d5mji",
+        "service_hd228rr",
+        "template_metap3c",
         {
           name: form.name,
           email: form.email,
@@ -33,7 +33,7 @@ function Contact() {
           service: form.service,
           message: form.message,
         },
-        "q94zCmlHye0Fub3AO"
+        "EGgiCAv5U_wF4O2Vm"
       )
       .then(() => {
         alert("✅ Thank you! Your message has been sent.");
@@ -79,7 +79,7 @@ function Contact() {
 
             <div className="info-box">
               <h3>📧 Email</h3>
-              <p>d2dwasteremoval@gmail.com</p>
+              <p>primemoveuae999@gmail.com</p>
             </div>
 
             <div className="info-box">
