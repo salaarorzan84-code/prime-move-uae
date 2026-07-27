@@ -255,6 +255,38 @@ button{
 /*==============================
         MOBILE
 ==============================*/
+@media (max-width:768px){
+
+    .navbar{
+        padding:18px 20px;
+        flex-direction:column;
+        gap:20px;
+        text-align:center;
+    }
+
+    .logo{
+        font-size:26px;
+        line-height:1.2;
+    }
+
+    .nav-links{
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:18px;
+    }
+
+    .nav-links li{
+        font-size:17px;
+    }
+
+    .quote-btn{
+        width:220px;
+        padding:15px 20px;
+        font-size:17px;
+    }
+
+}
 
 @media (max-width:768px){
 
