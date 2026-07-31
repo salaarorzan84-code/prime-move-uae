@@ -1,38 +1,37 @@
-import truck from "../assets/images/truck.jpg";
+import aboutImage from "../assets/images/about.jpg";
 
 function About() {
   return (
     <section className="about" id="about">
-
+      {/* Left Side - Image */}
       <div className="about-image">
-        <img src={truck} alt="Prime Move UAE" />
+        <img src={aboutImage} alt="About Prime Move UAE" />
       </div>
 
+      {/* Right Side - Content */}
       <div className="about-content">
-
-        <span className="about-tag">
-          ABOUT US
-        </span>
+        <span className="about-tag">ABOUT US</span>
 
         <h2>
-          Trusted Moving Company <br />
+          Trusted Moving Company
+          <br />
           Across UAE
         </h2>
 
         <p>
-          Prime Move UAE provides professional home, apartment,
-          villa and office moving services across the UAE.
-          We ensure every move is safe, fast and stress-free.
+          Prime Move UAE provides professional home, apartment, villa and
+          office moving services across all Emirates. We ensure every move is
+          safe, fast and completely stress-free.
         </p>
 
         <p>
-          Our experienced team handles packing, loading,
-          transportation and unloading with complete care,
-          giving you a smooth moving experience from start to finish.
+          Our experienced team handles packing, loading, transportation and
+          unloading with complete care, giving you a smooth moving experience
+          from start to finish.
         </p>
 
+        {/* Features */}
         <div className="about-features">
-
           <div className="feature-card">
             <h3>10+</h3>
             <p>Years Experience</p>
@@ -52,15 +51,13 @@ function About() {
             <h3>100%</h3>
             <p>Safe Moving</p>
           </div>
-
         </div>
 
-        <button className="about-btn">
+        {/* Button */}
+        <a href="#contact" className="about-btn">
           Learn More
-        </button>
-
+        </a>
       </div>
-
     </section>
   );
 }
